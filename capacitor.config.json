@@ -1,0 +1,8 @@
+{
+  "appId": "com.maisfacil.maisfacilapp",
+  "appName": "+Facil",
+  "webDir": "dist",
+  "android": {
+    "path": "android"
+  }
+}

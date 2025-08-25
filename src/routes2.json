@@ -1,0 +1,95 @@
+{
+  "Molócue": {
+    "Khurula": 400
+  },
+  "Mocuba": {
+    "Khurula": 800
+  },
+  "Namacurra": {
+    "Khurula": 1000
+  },
+  "Nicoadala": {
+    "Khurula": 1100
+  },
+  "Zero": {
+    "Khurula": 1300
+  },
+  "Khaia": {
+    "Khurula": 1500
+  },
+  "Gorogozá": {
+    "Khurula": 2100
+  },
+  "Inchope": {
+    "Khurula": 2200,
+    "NAGI": 2200
+  },
+  "Muchuecue": {
+    "Khurula": 2500
+  },
+  "Rio Save": {
+    "Khurula": 3500,
+    "NAGI": 4500
+  },
+  "Cruzamento Vilanculo": {
+    "Khurula": 4000
+  },
+  "Maxixe": {
+    "Khurula": 4500
+  },
+  "Xai-Xai": {
+    "Khurula": 4500,
+    "NAGI": 4500
+  },
+  "Maputo": {
+    "Khurula": 4500,
+    "CBI": 4500,
+    "ETRAGO": 4500,
+    "CITYLINK": 4500,
+    "NAGI": 4500,
+    "ESTA NA MODA": 4600
+  },
+  "Lichinga": {
+    "CBI": 1300,
+    "NAGI": 1300
+  },
+  "Beira": {
+    "CBI": 2500,
+    "CITYLINK": 2600,
+    "NAGI": 2500,
+    "ESTA NA MODA": 1100
+  },
+  "Pemba": {
+    "CBI": 900,
+    "ETRAGO": 900,
+    "NAGI": 900
+  },
+  "Montepuez": {
+    "CBI": 900,
+    "NAGI": 900
+  },
+  "Quelimane": {
+    "CBI": 1200,
+    "NAGI": 1200
+  },
+  "Tete": {
+    "CBI": 3800,
+    "CITYLINK": 3500,
+    "NAGI": 3800
+  },
+  "Chimoio": {
+    "CBI": 2300,
+    "CITYLINK": 2300,
+    "NAGI": 2300,
+    "ESTA NA MODA": 1250
+  },
+  "Cuamba": {
+    "NAGI": 700
+  },
+  "Nicuadala": {
+    "NAGI": 1200
+  },
+  "Inhambane": {
+    "NAGI": 4500
+  }
+}

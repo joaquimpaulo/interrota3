@@ -1,0 +1,198 @@
+{
+  "home": {
+    "welcome": "Bem-vindo ao +Facil",
+    "description": "Compre bilhetes de viagem de forma rápida e segura. Conectamos você às melhores rotas interprovinciais de Moçambique.",
+    "login": "Fazer Login",
+    "signup": "Criar Conta"
+  },
+  "login": {
+    "title": "Login",
+    "email": "Email",
+    "password": "Senha",
+    "continue": "Continuar",
+    "back": "Voltar",
+    "loading": "Carregando...",
+    "success": "Login efetuado com sucesso!",
+    "placeholders": {
+      "email": "Digite seu email",
+      "password": "Digite sua senha"
+    },
+    "errors": {
+      "email": "Por favor, insira um email válido.",
+      "password": "A senha é obrigatória.",
+      "invalid": "Email ou senha inválidos.",
+      "userNotFound": "Usuário não encontrado.",
+      "wrongPassword": "Senha incorreta.",
+      "invalidEmail": "Email inválido."
+    }
+  },
+
+  "signup": {
+    "title": "Criar Conta",
+    "name": "Nome",
+    "email": "Email",
+    "contact": "Contacto",
+    "address": "Moradia",
+    "familyContact": "Contacto alternativo",
+    "continue": "Continuar",
+    "back": "Voltar",
+    "password": "Senha",
+    "errors": {
+    "name": "Por favor, insira o seu nome.",
+    "contact": "Número de contacto inválido.",
+    "address": "Por favor, insira a sua morada.",
+    "familyContact": "Contacto alternativo inválido.",
+    "password": "A senha é obrigatória.",
+    "invalid": "Inscrição inválida. Por favor, verifique os campos.",
+    "emailInUse": "Este email já está em uso.",
+    "weakPassword": "A senha deve ter pelo menos 6 caracteres.",
+    "invalidEmail": "Endereço de email inválido."
+  },
+  "success": "Conta criada com sucesso!",
+  "placeholders": {
+    "name": "Digite seu nome",
+    "email": "Digite seu email",
+    "contact": "84xxxxxxx",
+    "address": "Digite sua moradia",
+    "familyContact": "84xxxxxxx",
+    "password": "Digite sua senha"
+  }
+  
+  },
+  "menu": {
+    "buyTicket": "Comprar Bilhetes",
+    "history": "Meus Bilhetes",
+    "exploreMoz": "Explore Moçambique"
+  },
+"ticket": {
+    "title": "Compra de Bilhete",
+    "passengerName": "Nome do Passageiro",
+    "idType": "Tipo de Identificação",
+    "idNumber": "Número da Identificação",
+    "company": "Companhia",
+    "departure": "Local de Partida",
+    "destination": "Destino",
+    "date": "Data da Viagem",
+    "quantity": "Quantidade de Bilhetes",
+    "familyContact": "Contacto de Emergência",
+    "hasDisability": "Possui Alguma Deficiência?",
+    "yeashas": "Sim",
+    "nohas": "Não",
+    "disabilityDetails": "Detalhes da Deficiência",
+    "totalPrice": "Preço Total",
+    "continue": "Continuar",
+    "success": "Bilhete salvo com sucesso!",
+    "error": "Por favor, preencha todos os campos corretamente.",
+
+    "placeholders": {
+      "selectIdType": "Selecione o tipo de identificação",
+      "selectCompany": "Selecione a companhia",
+      "selectDestination": "Selecione o destino",
+      "quantity": "Digite a quantidade",
+      "disabilityDetails": "Descreva a deficiência"
+    }
+  },
+  "options": {
+    "maputo": "Maputo",
+    "nampula": "Nampula",
+    "beira": "Beira",
+    "quelimane": "Quelimane",
+    "tete": "Tete",
+    "pemba": "Pemba",
+    "inhambane": "Inhambane",
+    "xaiXai": "Xai-Xai",
+    "chimoio": "Chimoio",
+    "lichinga": "Lichinga"
+  },
+  "myTickets": {
+    "title": "Meus Bilhetes",
+    "none": "Nenhum bilhete encontrado.",
+    "company": "Companhia",
+    "date": "Data",
+    "quantity": "Quantidade",
+    "familyContact": "Contacto alternativo",
+    "ticketNumber": "Número do Bilhete",
+    "departure": "Local de Partida",
+    "paymentMethod": "Método de Pagamento",
+    "unitPrice": "Preço Unitário",
+    "totalPrice": "Preço Total",
+    "download": "Baixar"
+  },
+  "ticketDetails": {
+    "title": "Detalhes do Bilhete",
+    "company": "Companhia",
+    "destination": "Destino",
+    "date": "Data",
+    "quantity": "Quantidade",
+    "familyContact": "Contacto Familiar",
+    "unitPrice": "Preço Unitário",
+    "totalPrice": "Preço Total",
+    "proceed": "Proceder para Pagamento",
+    "disability": "Detalhes da deficiência",
+    "edit": "Editar Bilhete",
+    "back": "Voltar",
+    "noTicket": "Nenhum bilhete encontrado. Preencha o formulário primeiro."
+  },
+  "paymentMethod": {
+    "title": "Método de Pagamento",
+    "mpesa": "Mpesa",
+    "emola": "Emola",
+    "back": "Voltar"
+  },
+  "payment": {
+    "title": "Método de Pagamento",
+    "mpesa": "Mpesa",
+    "emola": "Emola",
+    "millennium": "Millennium IZI",
+    "pay": "Pagar",
+    "back": "Voltar",
+    "error": "Selecione um método de pagamento!",
+    "success": "Pagamento processado com sucesso!"
+  },
+  "paymentSuccess": {
+    "title": "Pagamento Concluído",
+    "message": "O pagamento foi processado com sucesso. Seu bilhete está pronto!",
+    "viewTicket": "Visualizar Bilhete",
+    "backToMenu": "Voltar ao Menu Principal"
+  },
+  "pdf": {
+    "title": "Bilhete InterRota",
+    "company": "Companhia",
+    "destination": "Destino",
+    "date": "Data",
+    "quantity": "Quantidade",
+    "familyContact": "Contacto alternativo",
+    "generatedNote": "Este bilhete foi gerado automaticamente pelo sistema InterRota.",
+    "generating": "Gerando PDF do bilhete...",
+    "redirect": "Você será redirecionado em instantes."
+  },
+  "profile": {
+    "title": "Perfil",
+    "name": "Nome",
+    "contact": "Contacto",
+    "address": "Moradia",
+    "edit": "Editar Perfil",
+    "familyContact": "Contacto alternativo",
+    "save": "Salvar Alterações",
+    "back": "Voltar",
+    "logout": "Terminar sessão",
+    "error": "Preencha todos os campos corretamente!",
+    "success": "Perfil atualizado com sucesso!",
+    "placeholders": {
+      "name": "Seu nome",
+      "contact": "84xxxxxxx",
+      "address": "Sua moradia",
+      "familyContact": "84xxxxxxx"
+    }
+  },
+  "settings": {
+    "title": "Configurações",
+    "language": "Idioma",
+    "portuguese": "Português",
+    "english": "English",
+    "back": "Voltar"
+  },
+  "company": {
+    "title": "Escolha a Companhia"
+  }
+}
